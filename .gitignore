@@ -1,0 +1,16 @@
+# Visual Studio / .NET MAUI Ignore List
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Mac / Apple files
+.DS_Store
+
+# IDE specific files
+.vs/
+.idea/
+*.user
+
+# Secrets (DO NOT PUSH API KEYS)
+Platforms/Android/Resources/values/secrets.xml
